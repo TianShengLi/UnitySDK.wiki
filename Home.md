@@ -6,9 +6,7 @@ This repository is Unity3D projects
 
 1.  Download the zip file on the github project page.
 2.  Unzip the zip then place the files on your folder.
-3.  If you already setup vrshow client, find 3GlassesServer.exe in your windows task manager, then terminate it.
-4.  Run the SDK version of 3GlassesServer.exe which under the path: \3GlassesCore\3GalssesServer.exe.
-5.  Use Unity3D to open the project file in this SDK package folder.
+3.  Use Unity3D to open the project file in this SDK package folder.
 
 # Old SDK Upgrade
 **Warning: the new version SDK file's uuid has changed, this will cause prefab reference damage in your Unity.**
