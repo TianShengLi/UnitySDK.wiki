@@ -13,3 +13,7 @@ This repository is Unity3D projects
 
 1.  To solve this problem, remove all the old project files under 'Assets/ThreeGlasses' directory.
 2.  Copy the folder of 'Assets/ThreeGlasses' under SDK folder to your project folder.
+
+#### Issues:
+
+1. .Net 2.0 Subset Don't Support
